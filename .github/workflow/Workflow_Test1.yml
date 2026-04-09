@@ -1,0 +1,9 @@
+name: Check Issues 
+on: issues
+
+jobs: 
+  Output_Event:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Output the event 
+      run: echo "The event is ${{ toJson(github.event) }}"
